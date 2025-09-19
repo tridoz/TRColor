@@ -1,8 +1,12 @@
 {
-  "name": "dark",
+  "name": "TRColor",
   "displayName": "TRColor",
   "description": "?_?",
   "version": "0.0.1",
+  "publisher": "Tridoz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tridoz/TRColor.git"},
   "engines": {
     "vscode": "^1.104.0"
   },
